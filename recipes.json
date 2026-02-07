@@ -1,0 +1,454 @@
+{
+  "retete": [
+    {
+      "nume": "Supă de Legume cu Tăiței",
+      "categorie": "Supe",
+      "portii_baza": 10,
+      "timp_preparare": 45,
+      "descriere": "Supă nutritivă de legume cu tăiței de casă, ideală pentru copii",
+      "ingrediente": [
+        {
+          "nume": "Morcovi",
+          "cantitate": 300,
+          "unitate": "g"
+        },
+        {
+          "nume": "Țelină",
+          "cantitate": 150,
+          "unitate": "g"
+        },
+        {
+          "nume": "Pătrunjel (rădăcină)",
+          "cantitate": 100,
+          "unitate": "g"
+        },
+        {
+          "nume": "Cartofi",
+          "cantitate": 400,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 150,
+          "unitate": "g"
+        },
+        {
+          "nume": "Tăiței",
+          "cantitate": 150,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 50,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 15,
+          "unitate": "g"
+        },
+        {
+          "nume": "Apă",
+          "cantitate": 3000,
+          "unitate": "ml"
+        }
+      ]
+    },
+    {
+      "nume": "Piure de Cartofi cu Unt",
+      "categorie": "Garnituri",
+      "portii_baza": 10,
+      "timp_preparare": 30,
+      "descriere": "Piure cremos de cartofi, perfectat pentru copiii mici",
+      "ingrediente": [
+        {
+          "nume": "Cartofi",
+          "cantitate": 1200,
+          "unitate": "g"
+        },
+        {
+          "nume": "Lapte",
+          "cantitate": 300,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Unt",
+          "cantitate": 80,
+          "unitate": "g"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 10,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "nume": "Tocană de Pui cu Legume",
+      "categorie": "Preparate Principale",
+      "portii_baza": 10,
+      "timp_preparare": 60,
+      "descriere": "Tocană delicată de pui cu legume proaspete",
+      "ingrediente": [
+        {
+          "nume": "Piept de pui",
+          "cantitate": 800,
+          "unitate": "g"
+        },
+        {
+          "nume": "Morcovi",
+          "cantitate": 250,
+          "unitate": "g"
+        },
+        {
+          "nume": "Mazăre (congelată)",
+          "cantitate": 200,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 150,
+          "unitate": "g"
+        },
+        {
+          "nume": "Roșii (bulion)",
+          "cantitate": 200,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 60,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 12,
+          "unitate": "g"
+        },
+        {
+          "nume": "Apă",
+          "cantitate": 500,
+          "unitate": "ml"
+        }
+      ]
+    },
+    {
+      "nume": "Orez cu Lapte",
+      "categorie": "Desert",
+      "portii_baza": 10,
+      "timp_preparare": 40,
+      "descriere": "Desert tradițional românesc, cremos și dulce",
+      "ingrediente": [
+        {
+          "nume": "Orez",
+          "cantitate": 300,
+          "unitate": "g"
+        },
+        {
+          "nume": "Lapte",
+          "cantitate": 1500,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Zahăr",
+          "cantitate": 120,
+          "unitate": "g"
+        },
+        {
+          "nume": "Vanilie",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 3,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "nume": "Clătite Simple",
+      "categorie": "Desert",
+      "portii_baza": 10,
+      "timp_preparare": 35,
+      "descriere": "Clătite pufoase pentru micul dejun sau desert",
+      "ingrediente": [
+        {
+          "nume": "Făină",
+          "cantitate": 400,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ouă",
+          "cantitate": 400,
+          "unitate": "g"
+        },
+        {
+          "nume": "Lapte",
+          "cantitate": 800,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Zahăr",
+          "cantitate": 60,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei (pentru compoziție)",
+          "cantitate": 40,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Ulei (pentru prăjit)",
+          "cantitate": 100,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 5,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "nume": "Salată de Varză",
+      "categorie": "Salate",
+      "portii_baza": 10,
+      "timp_preparare": 15,
+      "descriere": "Salată proaspătă și crocantă de varză albă",
+      "ingrediente": [
+        {
+          "nume": "Varză albă",
+          "cantitate": 800,
+          "unitate": "g"
+        },
+        {
+          "nume": "Morcovi",
+          "cantitate": 200,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 50,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Oțet",
+          "cantitate": 30,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Zahăr",
+          "cantitate": 20,
+          "unitate": "g"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 10,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "nume": "Paste cu Sos de Roșii",
+      "categorie": "Preparate Principale",
+      "portii_baza": 10,
+      "timp_preparare": 30,
+      "descriere": "Paste italiene cu sos simplu de roșii",
+      "ingrediente": [
+        {
+          "nume": "Paste",
+          "cantitate": 700,
+          "unitate": "g"
+        },
+        {
+          "nume": "Bulion de roșii",
+          "cantitate": 500,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 100,
+          "unitate": "g"
+        },
+        {
+          "nume": "Usturoi",
+          "cantitate": 20,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei de măsline",
+          "cantitate": 60,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Zahăr",
+          "cantitate": 15,
+          "unitate": "g"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 15,
+          "unitate": "g"
+        },
+        {
+          "nume": "Busuioc uscat",
+          "cantitate": 5,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "nume": "Ciorbă de Fasole cu Afumătură",
+      "categorie": "Supe",
+      "portii_baza": 10,
+      "timp_preparare": 90,
+      "descriere": "Ciorbă tradițională românească, hrănitoare și gustoasă",
+      "ingrediente": [
+        {
+          "nume": "Fasole boabe (uscată)",
+          "cantitate": 400,
+          "unitate": "g"
+        },
+        {
+          "nume": "Afumătură (ciolan)",
+          "cantitate": 300,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 200,
+          "unitate": "g"
+        },
+        {
+          "nume": "Morcovi",
+          "cantitate": 150,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ardei roșu",
+          "cantitate": 100,
+          "unitate": "g"
+        },
+        {
+          "nume": "Bulion de roșii",
+          "cantitate": 150,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 50,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 15,
+          "unitate": "g"
+        },
+        {
+          "nume": "Boia de ardei",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Apă",
+          "cantitate": 3000,
+          "unitate": "ml"
+        }
+      ]
+    },
+    {
+      "nume": "Budincă de Griș",
+      "categorie": "Desert",
+      "portii_baza": 10,
+      "timp_preparare": 25,
+      "descriere": "Desert cremos și nutritiv pentru copii",
+      "ingrediente": [
+        {
+          "nume": "Griș",
+          "cantitate": 250,
+          "unitate": "g"
+        },
+        {
+          "nume": "Lapte",
+          "cantitate": 1200,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Zahăr",
+          "cantitate": 100,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ouă",
+          "cantitate": 200,
+          "unitate": "g"
+        },
+        {
+          "nume": "Unt",
+          "cantitate": 50,
+          "unitate": "g"
+        },
+        {
+          "nume": "Vanilie",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 3,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "nume": "Friptură de Vită cu Cartofi la Cuptor",
+      "categorie": "Preparate Principale",
+      "portii_baza": 10,
+      "timp_preparare": 75,
+      "descriere": "Friptură fragedă de vită cu garnitură de cartofi",
+      "ingrediente": [
+        {
+          "nume": "Mușchi de vită",
+          "cantitate": 1000,
+          "unitate": "g"
+        },
+        {
+          "nume": "Cartofi",
+          "cantitate": 1200,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 150,
+          "unitate": "g"
+        },
+        {
+          "nume": "Usturoi",
+          "cantitate": 30,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 80,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Rozmarin",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 20,
+          "unitate": "g"
+        },
+        {
+          "nume": "Piper",
+          "cantitate": 5,
+          "unitate": "g"
+        }
+      ]
+    }
+  ]
+}
