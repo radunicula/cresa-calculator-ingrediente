@@ -62,41 +62,106 @@ def generate_pdf(recipe_name, df, num_children, date_str):
     pdf = FPDF()
     pdf.add_page()
     
-    # Setare font UTF-8 (pentru diacritice românești)
-    pdf.add_font('DejaVu', '', '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', uni=True)
-    pdf.add_font('DejaVu', 'B', '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', uni=True)
+    # Încercare de încărcare fonturi DejaVu pentru diacritice
+    # Dacă nu reușește, folosește fonturile standard (fără diacritice)
+    try:
+        # Încercăm diferite căi pentru fonturi
+        font_paths = [
+            '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',
+            '/System/Library/Fonts/Supplemental/DejaVuSans.ttf',  # macOS
+            'C:\\Windows\\Fonts\\DejaVuSans.ttf',  # Windows
+        ]
+        
+        font_path = None
+        for path in font_paths:
+            if os.path.exists(path):
+                font_path = path
+                break
+        
+        if font_path:
+            font_dir = os.path.dirname(font_path)
+            pdf.add_font('DejaVu', '', os.path.join(font_dir, 'DejaVuSans.ttf'), uni=True)
+            pdf.add_font('DejaVu', 'B', os.path.join(font_dir, 'DejaVuSans-Bold.ttf'), uni=True)
+            pdf.add_font('DejaVu', 'I', os.path.join(font_dir, 'DejaVuSans-Oblique.ttf'), uni=True)
+            use_custom_font = True
+        else:
+            use_custom_font = False
+            st.warning("⚠️ Fonturile pentru diacritice nu sunt disponibile. PDF-ul va folosi fonturi standard.")
+    except Exception as e:
+        use_custom_font = False
+        st.warning(f"⚠️ Nu s-au putut încărca fonturile personalizate: {str(e)}")
+    
+    # Helper pentru text cu fallback
+    def safe_text(text):
+        """Convertește textul pentru a funcționa cu fonturile standard dacă e necesar"""
+        if use_custom_font:
+            return text
+        # Înlocuiește diacriticele românești cu echivalentele fără diacritice
+        replacements = {
+            'ă': 'a', 'Ă': 'A',
+            'â': 'a', 'Â': 'A',
+            'î': 'i', 'Î': 'I',
+            'ș': 's', 'Ș': 'S',
+            'ț': 't', 'Ț': 'T'
+        }
+        for old, new in replacements.items():
+            text = text.replace(old, new)
+        return text
     
     # Header
-    pdf.set_font('DejaVu', 'B', 16)
-    pdf.cell(0, 10, 'RAPORT NECESAR BRUT', 0, 1, 'C')
+    if use_custom_font:
+        pdf.set_font('DejaVu', 'B', 16)
+    else:
+        pdf.set_font('Arial', 'B', 16)
+    pdf.cell(0, 10, safe_text('RAPORT NECESAR BRUT'), 0, 1, 'C')
     
-    pdf.set_font('DejaVu', '', 12)
-    pdf.cell(0, 10, f'Data: {date_str}', 0, 1, 'C')
+    if use_custom_font:
+        pdf.set_font('DejaVu', '', 12)
+    else:
+        pdf.set_font('Arial', '', 12)
+    pdf.cell(0, 10, safe_text(f'Data: {date_str}'), 0, 1, 'C')
     pdf.ln(5)
     
     # Informații preparate
-    pdf.set_font('DejaVu', 'B', 14)
-    pdf.cell(0, 10, f'Preparat: {recipe_name}', 0, 1)
-    pdf.set_font('DejaVu', '', 12)
-    pdf.cell(0, 10, f'Număr copii: {num_children}', 0, 1)
+    if use_custom_font:
+        pdf.set_font('DejaVu', 'B', 14)
+    else:
+        pdf.set_font('Arial', 'B', 14)
+    pdf.cell(0, 10, safe_text(f'Preparat: {recipe_name}'), 0, 1)
+    
+    if use_custom_font:
+        pdf.set_font('DejaVu', '', 12)
+    else:
+        pdf.set_font('Arial', '', 12)
+    pdf.cell(0, 10, safe_text(f'Numar copii: {num_children}'), 0, 1)
     pdf.ln(5)
     
     # Tabel ingrediente
-    pdf.set_font('DejaVu', 'B', 12)
+    if use_custom_font:
+        pdf.set_font('DejaVu', 'B', 12)
+    else:
+        pdf.set_font('Arial', 'B', 12)
     pdf.cell(100, 10, 'Ingredient', 1, 0, 'C')
     pdf.cell(50, 10, 'Cantitate', 1, 0, 'C')
     pdf.cell(30, 10, 'Unitate', 1, 1, 'C')
     
-    pdf.set_font('DejaVu', '', 11)
+    if use_custom_font:
+        pdf.set_font('DejaVu', '', 11)
+    else:
+        pdf.set_font('Arial', '', 11)
+    
     for index, row in df.iterrows():
-        pdf.cell(100, 10, row['Ingredient'], 1, 0)
+        pdf.cell(100, 10, safe_text(row['Ingredient']), 1, 0)
         pdf.cell(50, 10, str(row['Cantitate (g/ml)']), 1, 0, 'C')
         pdf.cell(30, 10, row['Unitate'], 1, 1, 'C')
     
     # Footer
     pdf.ln(10)
-    pdf.set_font('DejaVu', 'I', 10)
-    pdf.cell(0, 10, 'Document generat automat - Calculator Necesar Brut Creșă', 0, 1, 'C')
+    if use_custom_font:
+        pdf.set_font('DejaVu', 'I', 10)
+    else:
+        pdf.set_font('Arial', 'I', 10)
+    pdf.cell(0, 10, safe_text('Document generat automat - Calculator Necesar Brut Cresa'), 0, 1, 'C')
     
     # Salvare PDF
     pdf_filename = f'raport_{recipe_name.replace(" ", "_")}_{date_str.replace("/", "-")}.pdf'
