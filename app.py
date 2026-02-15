@@ -17,12 +17,63 @@ st.set_page_config(
 def load_data():
     """Încarcă rețetele și meniul saptamanal"""
     with open('recipes.json', 'r', encoding='utf-8') as f:
-        recipes = json.load(f)
+        recipes_data = json.load(f)
+    
+    recipes = recipes_data
+    menu = None
+
+    # Încercăm să încărcăm meniul extern
     try:
-        with open('menu_saptamanal.json', 'r', encoding='utf-8') as f:
-            menu = json.load(f)
-    except FileNotFoundError:
-        menu = None
+        if os.path.exists('menu_saptamanal.json'):
+            with open('menu_saptamanal.json', 'r', encoding='utf-8') as f:
+                menu = json.load(f)
+    except Exception:
+        pass
+
+    # Dacă nu avem meniu extern, folosim cel din recipes.json
+    if not menu and 'meniu_saptamanal' in recipes_data:
+        raw_menu = recipes_data['meniu_saptamanal']
+        
+        # Mapări pentru a aduce meniul la formatul așteptat de aplicație
+        day_map = {
+            "luni": "Luni", "marti": "Marti", "miercuri": "Miercuri", 
+            "joi": "Joi", "vineri": "Vineri"
+        }
+        
+        slot_map = {
+            "mic_dejun": "Mic dejun",
+            "gustare_1": "Gustare 1",
+            "pranz_ciorba": "Pranz",
+            "pranz_fel_principal": "Pranz",
+            "gustare_2": "Gustare 2"
+        }
+        
+        normalized_menu = {"zile": {}}
+        
+        # Creăm un index al rețetelor pentru căutare rapidă după ID
+        recipes_by_id = {r['id']: r['nume'] for r in recipes_data['retete']}
+        
+        for raw_day, day_name in day_map.items():
+            if raw_day in raw_menu:
+                normalized_menu["zile"][day_name] = {
+                    "Mic dejun": [], "Gustare 1": [], "Pranz": [], "Gustare 2": []
+                }
+                
+                for raw_slot, slot_data in raw_menu[raw_day].items():
+                    app_slot = slot_map.get(raw_slot)
+                    if app_slot:
+                        # Adăugăm rețeta principală
+                        rid1 = slot_data.get('retetaId')
+                        if rid1 in recipes_by_id:
+                            normalized_menu["zile"][day_name][app_slot].append(recipes_by_id[rid1])
+                        
+                        # Adăugăm rețeta secundară dacă există (ex: mămăligă)
+                        rid2 = slot_data.get('retetaId2')
+                        if rid2 in recipes_by_id:
+                            normalized_menu["zile"][day_name][app_slot].append(recipes_by_id[rid2])
+        
+        menu = normalized_menu
+        
     return recipes, menu
 
 # Funcție pentru conversie unități
@@ -70,7 +121,8 @@ def calculate_aggregated_quantities(selected_recipes_data, num_children):
         if not recipe:
             continue
             
-        base_portions = recipe['portii_baza']
+        # Default to 1 portion if portii_baza is missing
+        base_portions = recipe.get('portii_baza', 1)
         scale_factor = num_children / base_portions
         
         for ingredient in recipe['ingrediente']:
@@ -202,8 +254,9 @@ def generate_pdf(selected_meals, df, num_children, date_str):
     }
     
     for meal, time in meal_times.items():
-        item = selected_meals.get(meal, "---")
-        pdf.cell(0, 7, safe_text(f"{meal}: {time} - {item}"), 0, 1)
+        items = selected_meals.get(meal, [])
+        item_text = ", ".join(items) if items else "---"
+        pdf.cell(0, 7, safe_text(f"{meal}: {time} - {item_text}"), 0, 1)
         pdf.ln(2)
 
     # Salvare PDF
@@ -268,10 +321,10 @@ def main():
         
         # Mapping sloturi către categorii permise
         slot_categories = {
-            "Mic dejun": ["MIC_DEJUN"],
-            "Gustare 1": ["GUSTARE_1"],
-            "Pranz": ["PRANZ_CIORBA", "PRANZ_PRINCIPAL"],
-            "Gustare 2": ["GUSTARE_2"]
+            "Mic dejun": ["Mic_de_jun"],
+            "Gustare 1": ["Gustare_1"],
+            "Pranz": ["Pranz_Ciorba", "Pranz_Fel_Principal"],
+            "Gustare 2": ["Gustare_2"]
         }
         
         selected_meals = {}
@@ -421,10 +474,10 @@ def main():
             
             # Mapping sloturi către categorii permise (reuse logic)
             slot_categories = {
-                "Mic dejun": ["MIC_DEJUN"],
-                "Gustare 1": ["GUSTARE_1"],
-                "Pranz": ["PRANZ_CIORBA", "PRANZ_PRINCIPAL"],
-                "Gustare 2": ["GUSTARE_2"]
+                "Mic dejun": ["Mic_de_jun"],
+                "Gustare 1": ["Gustare_1"],
+                "Pranz": ["Pranz_Ciorba", "Pranz_Fel_Principal"],
+                "Gustare 2": ["Gustare_2"]
             }
             
             recipe_names_by_cat = {}

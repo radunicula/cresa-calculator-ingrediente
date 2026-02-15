@@ -1,926 +1,996 @@
 {
   "retete": [
     {
-      "nume": "Tartine cu unt și mușchi file și ardei",
-      "categorie": "MIC_DEJUN",
-      "portii_baza": 25,
+      "id": 1,
+      "nume": "Tartine cu muschi file și ardei",
+      "categorie": "Mic_de_jun",
+      "portie": "1 copil - 50g pâine",
       "ingrediente": [
         {
-          "nume": "Pâine tartine",
-          "cantitate": 1250,
+          "nume": "Pâine",
+          "cantitate": 50,
           "unitate": "g"
         },
         {
-          "nume": "Unt",
-          "cantitate": 275,
+          "nume": "Muschi file",
+          "cantitate": 30,
           "unitate": "g"
         },
         {
-          "nume": "Mușchi file",
-          "cantitate": 750,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ardei gras",
-          "cantitate": 500,
+          "nume": "Ardei",
+          "cantitate": 20,
           "unitate": "g"
         }
       ]
     },
     {
-      "nume": "Tartine cu unt și cașcaval și castravete",
-      "categorie": "MIC_DEJUN",
-      "portii_baza": 25,
+      "id": 2,
+      "nume": "Tartine cu unt și cașcaval",
+      "categorie": "Mic_de_jun",
+      "portie": "1 copil - 50g pâine",
       "ingrediente": [
         {
-          "nume": "Pâine tartine",
-          "cantitate": 1250,
+          "nume": "Pâine",
+          "cantitate": 50,
           "unitate": "g"
         },
         {
           "nume": "Unt",
-          "cantitate": 275,
+          "cantitate": 11,
           "unitate": "g"
         },
         {
           "nume": "Cașcaval",
-          "cantitate": 500,
+          "cantitate": 20,
           "unitate": "g"
         },
         {
-          "nume": "Castravete",
-          "cantitate": 500,
+          "nume": "Castraveți",
+          "cantitate": 20,
           "unitate": "g"
         }
       ]
     },
     {
-      "nume": "Tartine cu unt și gem de caise și roșii",
-      "categorie": "MIC_DEJUN",
-      "portii_baza": 25,
+      "id": 3,
+      "nume": "Tartine cu unt și ou fiert",
+      "categorie": "Mic_de_jun",
+      "portie": "1 copil - 50g pâine",
       "ingrediente": [
         {
-          "nume": "Pâine tartine",
-          "cantitate": 1250,
+          "nume": "Pâine",
+          "cantitate": 50,
           "unitate": "g"
         },
         {
           "nume": "Unt",
-          "cantitate": 275,
+          "cantitate": 11,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ou",
+          "cantitate": 0.5,
+          "unitate": "bucată"
+        },
+        {
+          "nume": "Roșie",
+          "cantitate": 20,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nume": "Tartine cu unt și gem",
+      "categorie": "Mic_de_jun",
+      "portie": "1 copil - 50g pâine",
+      "ingrediente": [
+        {
+          "nume": "Pâine",
+          "cantitate": 50,
+          "unitate": "g"
+        },
+        {
+          "nume": "Unt",
+          "cantitate": 11,
           "unitate": "g"
         },
         {
           "nume": "Gem de caise",
-          "cantitate": 500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Roșii",
-          "cantitate": 500,
-          "unitate": "g"
-        }
-      ]
-    },
-    {
-      "nume": "Tartine cu unt și gem de prune",
-      "categorie": "MIC_DEJUN",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Pâine tartine",
-          "cantitate": 1250,
-          "unitate": "g"
-        },
-        {
-          "nume": "Unt",
-          "cantitate": 275,
-          "unitate": "g"
-        },
-        {
-          "nume": "Gem de prune",
-          "cantitate": 500,
-          "unitate": "g"
-        }
-      ]
-    },
-    {
-      "nume": "Cereale cu lapte",
-      "categorie": "MIC_DEJUN",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Cereale",
-          "cantitate": 1250,
-          "unitate": "g"
-        },
-        {
-          "nume": "Lapte",
-          "cantitate": 5000,
-          "unitate": "ml"
-        }
-      ]
-    },
-    {
-      "nume": "Lapte (180ml)",
-      "categorie": "MIC_DEJUN",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Lapte",
-          "cantitate": 4500,
-          "unitate": "ml"
-        }
-      ]
-    },
-    {
-      "nume": "Ceai de mentă (200ml)",
-      "categorie": "MIC_DEJUN",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Ceai de mentă",
-          "cantitate": 50,
-          "unitate": "g"
-        },
-        {
-          "nume": "Apă",
-          "cantitate": 5000,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Zahăr",
-          "cantitate": 250,
-          "unitate": "g"
-        }
-      ]
-    },
-    {
-      "nume": "Ceai de lămâie (200ml)",
-      "categorie": "MIC_DEJUN",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Ceai de lămâie",
-          "cantitate": 50,
-          "unitate": "g"
-        },
-        {
-          "nume": "Apă",
-          "cantitate": 5000,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Zahăr",
-          "cantitate": 250,
-          "unitate": "g"
-        }
-      ]
-    },
-    {
-      "nume": "Banană (100g)",
-      "categorie": "GUSTARE_1",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Banane",
-          "cantitate": 2500,
-          "unitate": "g"
-        }
-      ]
-    },
-    {
-      "nume": "Caise din compot (100g)",
-      "categorie": "GUSTARE_1",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Compot de caise",
-          "cantitate": 2500,
-          "unitate": "g"
-        }
-      ]
-    },
-    {
-      "nume": "Piersică din compot (100g)",
-      "categorie": "GUSTARE_1",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Compot de piersici",
-          "cantitate": 2500,
-          "unitate": "g"
-        }
-      ]
-    },
-    {
-      "nume": "Ciorbă de legume (200g)",
-      "categorie": "PRANZ_CIORBA",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Cartofi",
-          "cantitate": 1000,
-          "unitate": "g"
-        },
-        {
-          "nume": "Morcovi",
-          "cantitate": 500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ceapă",
-          "cantitate": 300,
-          "unitate": "g"
-        },
-        {
-          "nume": "Țelină",
-          "cantitate": 300,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ardei gras",
-          "cantitate": 400,
-          "unitate": "g"
-        },
-        {
-          "nume": "Roșii",
-          "cantitate": 500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Pătrunjel",
-          "cantitate": 100,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ulei",
-          "cantitate": 150,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Sare",
-          "cantitate": 50,
-          "unitate": "g"
-        },
-        {
-          "nume": "Apă",
-          "cantitate": 4000,
-          "unitate": "ml"
-        }
-      ]
-    },
-    {
-      "nume": "Ciorbă a la grec din carne de curcan (200g)",
-      "categorie": "PRANZ_CIORBA",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Carne de curcan",
-          "cantitate": 1500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Orez",
-          "cantitate": 300,
-          "unitate": "g"
-        },
-        {
-          "nume": "Morcovi",
-          "cantitate": 400,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ceapă",
-          "cantitate": 300,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ouă",
-          "cantitate": 10,
-          "unitate": "bucăți"
-        },
-        {
-          "nume": "Lămâie",
-          "cantitate": 200,
-          "unitate": "g"
-        },
-        {
-          "nume": "Pătrunjel",
-          "cantitate": 100,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ulei",
-          "cantitate": 150,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Sare",
-          "cantitate": 50,
-          "unitate": "g"
-        },
-        {
-          "nume": "Apă",
-          "cantitate": 4000,
-          "unitate": "ml"
-        }
-      ]
-    },
-    {
-      "nume": "Ciorbă de varză (200g)",
-      "categorie": "PRANZ_CIORBA",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Varză acră",
-          "cantitate": 1500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Carne de porc",
-          "cantitate": 1000,
-          "unitate": "g"
-        },
-        {
-          "nume": "Morcovi",
-          "cantitate": 400,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ceapă",
-          "cantitate": 300,
-          "unitate": "g"
-        },
-        {
-          "nume": "Roșii",
-          "cantitate": 500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ardei gras",
-          "cantitate": 300,
-          "unitate": "g"
-        },
-        {
-          "nume": "Pătrunjel",
-          "cantitate": 100,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ulei",
-          "cantitate": 150,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Sare",
-          "cantitate": 50,
-          "unitate": "g"
-        },
-        {
-          "nume": "Apă",
-          "cantitate": 4000,
-          "unitate": "ml"
-        }
-      ]
-    },
-    {
-      "nume": "Supă cu paste făinoase (200g)",
-      "categorie": "PRANZ_CIORBA",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Paste făinoase",
-          "cantitate": 500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Morcovi",
-          "cantitate": 500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ceapă",
-          "cantitate": 300,
-          "unitate": "g"
-        },
-        {
-          "nume": "Pătrunjel",
-          "cantitate": 100,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ulei",
-          "cantitate": 150,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Sare",
-          "cantitate": 50,
-          "unitate": "g"
-        },
-        {
-          "nume": "Apă",
-          "cantitate": 4500,
-          "unitate": "ml"
-        }
-      ]
-    },
-    {
-      "nume": "Ciorbă ardeleenească cu carne de pui (200g)",
-      "categorie": "PRANZ_CIORBA",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Carne de pui",
-          "cantitate": 1500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Cartofi",
-          "cantitate": 800,
-          "unitate": "g"
-        },
-        {
-          "nume": "Morcovi",
-          "cantitate": 400,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ceapă",
-          "cantitate": 300,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ardei gras",
-          "cantitate": 400,
-          "unitate": "g"
-        },
-        {
-          "nume": "Roșii",
-          "cantitate": 500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Smântână",
-          "cantitate": 500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Pătrunjel",
-          "cantitate": 100,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ulei",
-          "cantitate": 150,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Sare",
-          "cantitate": 50,
-          "unitate": "g"
-        },
-        {
-          "nume": "Apă",
-          "cantitate": 4000,
-          "unitate": "ml"
-        }
-      ]
-    },
-    {
-      "nume": "Ostropel cu carne de pui și mămăligă (150g)",
-      "categorie": "PRANZ_PRINCIPAL",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Carne de pui",
-          "cantitate": 2000,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ceapă",
-          "cantitate": 400,
-          "unitate": "g"
-        },
-        {
-          "nume": "Roșii",
-          "cantitate": 600,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ardei gras",
-          "cantitate": 400,
-          "unitate": "g"
-        },
-        {
-          "nume": "Usturoi",
-          "cantitate": 50,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ulei",
-          "cantitate": 200,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Sare",
-          "cantitate": 50,
-          "unitate": "g"
-        },
-        {
-          "nume": "Piper",
-          "cantitate": 20,
-          "unitate": "g"
-        },
-        {
-          "nume": "Mălai",
-          "cantitate": 1000,
-          "unitate": "g"
-        },
-        {
-          "nume": "Apă",
-          "cantitate": 3000,
-          "unitate": "ml"
-        }
-      ]
-    },
-    {
-      "nume": "Orez chinezesc cu piept de pui la cuptor și sfeclă roșie (150g)",
-      "categorie": "PRANZ_PRINCIPAL",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Piept de pui",
-          "cantitate": 1500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Orez",
-          "cantitate": 1000,
-          "unitate": "g"
-        },
-        {
-          "nume": "Morcovi",
-          "cantitate": 500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Mazăre",
-          "cantitate": 400,
-          "unitate": "g"
-        },
-        {
-          "nume": "Porumb",
-          "cantitate": 400,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ceapă",
-          "cantitate": 300,
-          "unitate": "g"
-        },
-        {
-          "nume": "Usturoi",
-          "cantitate": 50,
-          "unitate": "g"
-        },
-        {
-          "nume": "Sfeclă roșie",
-          "cantitate": 800,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ulei",
-          "cantitate": 200,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Sos de soia",
-          "cantitate": 150,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Sare",
-          "cantitate": 50,
-          "unitate": "g"
-        }
-      ]
-    },
-    {
-      "nume": "Paste bolognese (150g)",
-      "categorie": "PRANZ_PRINCIPAL",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Paste",
-          "cantitate": 1500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Carne tocată",
-          "cantitate": 1500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Roșii",
-          "cantitate": 800,
-          "unitate": "g"
-        },
-        {
-          "nume": "Bulion de roșii",
-          "cantitate": 500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ceapă",
-          "cantitate": 400,
-          "unitate": "g"
-        },
-        {
-          "nume": "Morcovi",
-          "cantitate": 300,
-          "unitate": "g"
-        },
-        {
-          "nume": "Usturoi",
-          "cantitate": 50,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ulei de măsline",
-          "cantitate": 150,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Oregano",
-          "cantitate": 20,
-          "unitate": "g"
-        },
-        {
-          "nume": "Busuioc",
-          "cantitate": 20,
-          "unitate": "g"
-        },
-        {
-          "nume": "Sare",
-          "cantitate": 50,
-          "unitate": "g"
-        }
-      ]
-    },
-    {
-      "nume": "Ghiveci de legume cu carne de pui (150g)",
-      "categorie": "PRANZ_PRINCIPAL",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Carne de pui",
-          "cantitate": 1200,
-          "unitate": "g"
-        },
-        {
-          "nume": "Cartofi",
-          "cantitate": 800,
-          "unitate": "g"
-        },
-        {
-          "nume": "Vinete",
-          "cantitate": 600,
-          "unitate": "g"
-        },
-        {
-          "nume": "Dovlecei",
-          "cantitate": 600,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ardei gras",
-          "cantitate": 500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Roșii",
-          "cantitate": 600,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ceapă",
-          "cantitate": 400,
-          "unitate": "g"
-        },
-        {
-          "nume": "Morcovi",
-          "cantitate": 400,
-          "unitate": "g"
-        },
-        {
-          "nume": "Pătrunjel",
-          "cantitate": 100,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ulei",
-          "cantitate": 250,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Sare",
-          "cantitate": 50,
-          "unitate": "g"
-        }
-      ]
-    },
-    {
-      "nume": "Tocănița de vițel cu piure de cartofi și ardei copt (150g)",
-      "categorie": "PRANZ_PRINCIPAL",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Carne de vițel",
-          "cantitate": 1500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Cartofi",
-          "cantitate": 1500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ardei gras",
-          "cantitate": 600,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ceapă",
-          "cantitate": 400,
-          "unitate": "g"
-        },
-        {
-          "nume": "Roșii",
-          "cantitate": 500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Usturoi",
-          "cantitate": 50,
-          "unitate": "g"
-        },
-        {
-          "nume": "Lapte",
-          "cantitate": 500,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Unt",
-          "cantitate": 200,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ulei",
-          "cantitate": 200,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Sare",
-          "cantitate": 50,
-          "unitate": "g"
-        },
-        {
-          "nume": "Piper",
           "cantitate": 20,
           "unitate": "g"
         }
       ]
     },
     {
-      "nume": "Iaurt Activia cu cereale (163g)",
-      "categorie": "GUSTARE_2",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Iaurt Activia",
-          "cantitate": 25,
-          "unitate": "bucăți"
-        },
-        {
-          "nume": "Cereale",
-          "cantitate": 825,
-          "unitate": "g"
-        }
-      ]
-    },
-    {
-      "nume": "Brioșă cu afine (100g)",
-      "categorie": "GUSTARE_2",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Făină",
-          "cantitate": 1000,
-          "unitate": "g"
-        },
-        {
-          "nume": "Zahăr",
-          "cantitate": 500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Ouă",
-          "cantitate": 10,
-          "unitate": "bucăți"
-        },
-        {
-          "nume": "Lapte",
-          "cantitate": 400,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Unt",
-          "cantitate": 300,
-          "unitate": "g"
-        },
-        {
-          "nume": "Afine",
-          "cantitate": 600,
-          "unitate": "g"
-        },
-        {
-          "nume": "Praf de copt",
-          "cantitate": 50,
-          "unitate": "g"
-        },
-        {
-          "nume": "Vanilie",
-          "cantitate": 20,
-          "unitate": "g"
-        }
-      ]
-    },
-    {
-      "nume": "Baton cu vanilie (80g)",
-      "categorie": "GUSTARE_2",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Baton cu vanilie",
-          "cantitate": 25,
-          "unitate": "bucăți"
-        }
-      ]
-    },
-    {
-      "nume": "Griș cu lapte (180g)",
-      "categorie": "GUSTARE_2",
-      "portii_baza": 25,
-      "ingrediente": [
-        {
-          "nume": "Griș",
-          "cantitate": 500,
-          "unitate": "g"
-        },
-        {
-          "nume": "Lapte",
-          "cantitate": 4000,
-          "unitate": "ml"
-        },
-        {
-          "nume": "Zahăr",
-          "cantitate": 300,
-          "unitate": "g"
-        },
-        {
-          "nume": "Vanilie",
-          "cantitate": 20,
-          "unitate": "g"
-        },
-        {
-          "nume": "Sare",
-          "cantitate": 10,
-          "unitate": "g"
-        }
-      ]
-    },
-    {
+      "id": 5,
       "nume": "Tartine cu șuncă și ardei",
-      "categorie": "GUSTARE_2",
-      "portii_baza": 25,
+      "categorie": "Mic_de_jun",
+      "portie": "1 copil - 50g pâine",
       "ingrediente": [
         {
-          "nume": "Pâine tartine",
-          "cantitate": 1250,
+          "nume": "Pâine",
+          "cantitate": 50,
+          "unitate": "g"
+        },
+        {
+          "nume": "Unt",
+          "cantitate": 11,
           "unitate": "g"
         },
         {
           "nume": "Șuncă",
-          "cantitate": 750,
+          "cantitate": 30,
           "unitate": "g"
         },
         {
-          "nume": "Ardei gras",
-          "cantitate": 500,
+          "nume": "Ardei",
+          "cantitate": 20,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "nume": "Cereale cu lapte",
+      "categorie": "Mic_de_jun",
+      "portie": "1 copil",
+      "ingrediente": [
+        {
+          "nume": "Lapte",
+          "cantitate": 200,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Cereale",
+          "cantitate": 30,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "nume": "Lapte",
+      "categorie": "Mic_de_jun",
+      "portie": "1 copil",
+      "ingrediente": [
+        {
+          "nume": "Lapte",
+          "cantitate": 180,
+          "unitate": "ml"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "nume": "Ceai de mentă",
+      "categorie": "Mic_de_jun",
+      "portie": "1 copil",
+      "ingrediente": [
+        {
+          "nume": "Apă fierbinte",
+          "cantitate": 200,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Mentă (frunze)",
+          "cantitate": 3,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "nume": "Ceai de lămâie",
+      "categorie": "Mic_de_jun",
+      "portie": "1 copil",
+      "ingrediente": [
+        {
+          "nume": "Apă fierbinte",
+          "cantitate": 200,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Lămâie (zeamă)",
+          "cantitate": 15,
+          "unitate": "ml"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "nume": "Banana",
+      "categorie": "Gustare_1",
+      "portie": "1 copil",
+      "ingrediente": [
+        {
+          "nume": "Banana",
+          "cantitate": 100,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "nume": "Caise din compot",
+      "categorie": "Gustare_1",
+      "portie": "1 copil",
+      "ingrediente": [
+        {
+          "nume": "Caise din compot",
+          "cantitate": 100,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "nume": "Piersică din compot",
+      "categorie": "Gustare_1",
+      "portie": "1 copil",
+      "ingrediente": [
+        {
+          "nume": "Piersică din compot",
+          "cantitate": 100,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "nume": "Ciorbă de legume",
+      "categorie": "Pranz_Ciorba",
+      "portie": "1 copil - 200g",
+      "ingrediente": [
+        {
+          "nume": "Morcovi",
+          "cantitate": 20,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Țelină",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ardei",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Fasole",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Mazăre",
+          "cantitate": 5,
+          "unitate": "g"
+        },
+        {
+          "nume": "Cartofi",
+          "cantitate": 20,
+          "unitate": "g"
+        },
+        {
+          "nume": "Pastă tomate",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 3,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 2,
+          "unitate": "g"
+        },
+        {
+          "nume": "Pătrunjel",
+          "cantitate": 2,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "nume": "Ciorbă a la Grec",
+      "categorie": "Pranz_Ciorba",
+      "portie": "1 copil - 200g",
+      "ingrediente": [
+        {
+          "nume": "Morcov",
+          "cantitate": 20,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ardei",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Țelină",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Smântână",
+          "cantitate": 20,
+          "unitate": "g"
+        },
+        {
+          "nume": "Făină",
+          "cantitate": 2,
+          "unitate": "g"
+        },
+        {
+          "nume": "Tarhon",
+          "cantitate": 2,
+          "unitate": "g"
+        },
+        {
+          "nume": "Carne de curcan",
+          "cantitate": 30,
+          "unitate": "g"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 2,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 3,
+          "unitate": "ml"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "nume": "Ciorbă de varză",
+      "categorie": "Pranz_Ciorba",
+      "portie": "1 copil - 200g",
+      "ingrediente": [
+        {
+          "nume": "Varză",
+          "cantitate": 100,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ardei",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Morcov",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Cartofi",
+          "cantitate": 20,
+          "unitate": "g"
+        },
+        {
+          "nume": "Pastă tomate",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 3,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 2,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "nume": "Supă cu paste frunzulite",
+      "categorie": "Pranz_Ciorba",
+      "portie": "1 copil - 200g",
+      "ingrediente": [
+        {
+          "nume": "Paste frunzulite",
+          "cantitate": 15,
+          "unitate": "g"
+        },
+        {
+          "nume": "Morcov",
+          "cantitate": 15,
+          "unitate": "g"
+        },
+        {
+          "nume": "Țelină",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 3,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 2,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "nume": "Ciorbă ardelenească",
+      "categorie": "Pranz_Ciorba",
+      "portie": "1 copil - 200g",
+      "ingrediente": [
+        {
+          "nume": "Carne de pui",
+          "cantitate": 30,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ardei",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Țelină",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Morcovi",
+          "cantitate": 20,
+          "unitate": "g"
+        },
+        {
+          "nume": "Smântână",
+          "cantitate": 20,
+          "unitate": "g"
+        },
+        {
+          "nume": "Făină",
+          "cantitate": 2,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 3,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 2,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "nume": "Ostropel cu carne de curcan",
+      "categorie": "Pranz_Fel_Principal",
+      "portie": "1 copil - 100g carne",
+      "ingrediente": [
+        {
+          "nume": "Carne de pui/curcan",
+          "cantitate": 60,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Morcovi",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ardei",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Usturoi",
+          "cantitate": 3,
+          "unitate": "g"
+        },
+        {
+          "nume": "Amidon",
+          "cantitate": 2,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 3,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Pasta de rosii",
+          "cantitate": 15,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 1,
+          "unitate": "g"
+        },
+        {
+          "nume": "Piper",
+          "cantitate": 0.5,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "nume": "Mămăligă",
+      "categorie": "Pranz_Fel_Principal",
+      "portie": "1 copil",
+      "ingrediente": [
+        {
+          "nume": "Mălai",
+          "cantitate": 40,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 1,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 2,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "nume": "Orez sârbesc cu piept de pui",
+      "categorie": "Pranz_Fel_Principal",
+      "portie": "1 copil",
+      "ingrediente": [
+        {
+          "nume": "Piept de pui",
+          "cantitate": 60,
+          "unitate": "g"
+        },
+        {
+          "nume": "Orez",
+          "cantitate": 30,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ardei",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 6,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 2,
+          "unitate": "g"
+        },
+        {
+          "nume": "Salată de sfeclă roșie",
+          "cantitate": 50,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "nume": "Paste bolognese",
+      "categorie": "Pranz_Fel_Principal",
+      "portie": "1 copil - 150g",
+      "ingrediente": [
+        {
+          "nume": "Carne tocată",
+          "cantitate": 60,
+          "unitate": "g"
+        },
+        {
+          "nume": "Paste",
+          "cantitate": 60,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 15,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ardei",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 4,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Pastă tomate",
+          "cantitate": 8,
+          "unitate": "g"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 2,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "nume": "Ghiveci cu legume și carne de pui",
+      "categorie": "Pranz_Fel_Principal",
+      "portie": "1 copil - 150g",
+      "ingrediente": [
+        {
+          "nume": "Carne de pui",
+          "cantitate": 60,
+          "unitate": "g"
+        },
+        {
+          "nume": "Cartofi",
+          "cantitate": 40,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ardei",
+          "cantitate": 15,
+          "unitate": "g"
+        },
+        {
+          "nume": "Morcov",
+          "cantitate": 15,
+          "unitate": "g"
+        },
+        {
+          "nume": "Roșii în bulion",
+          "cantitate": 20,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 5,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 2,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "nume": "Tocănită de vițel cu piure și ardei copt",
+      "categorie": "Pranz_Fel_Principal",
+      "portie": "1 copil - 150g",
+      "ingrediente": [
+        {
+          "nume": "Carne de vițel",
+          "cantitate": 60,
+          "unitate": "g"
+        },
+        {
+          "nume": "Cartofi (pentru piure)",
+          "cantitate": 80,
+          "unitate": "g"
+        },
+        {
+          "nume": "Unt",
+          "cantitate": 3,
+          "unitate": "g"
+        },
+        {
+          "nume": "Lapte",
+          "cantitate": 20,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Ardei copt",
+          "cantitate": 30,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ceapă",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 5,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 2,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "nume": "Iaurt Activia cu cereale",
+      "categorie": "Gustare_2",
+      "portie": "1 copil",
+      "ingrediente": [
+        {
+          "nume": "Iaurt Activia cu cereale",
+          "cantitate": 1,
+          "unitate": "bucată"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "nume": "Caise din compot pentru gustare 2",
+      "categorie": "Gustare_2",
+      "portie": "1 copil - 200g",
+      "ingrediente": [
+        {
+          "nume": "Caise din compot",
+          "cantitate": 200,
+          "unitate": "g"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "nume": "Baton cu vanilie",
+      "categorie": "Gustare_2",
+      "portie": "1 copil",
+      "ingrediente": [
+        {
+          "nume": "Baton cu vanilie",
+          "cantitate": 1,
+          "unitate": "bucată"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "nume": "Griș cu lapte",
+      "categorie": "Gustare_2",
+      "portie": "1 copil - 180g",
+      "ingrediente": [
+        {
+          "nume": "Zahăr",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Griș",
+          "cantitate": 25,
+          "unitate": "g"
+        },
+        {
+          "nume": "Unt",
+          "cantitate": 5,
+          "unitate": "g"
+        },
+        {
+          "nume": "Lapte",
+          "cantitate": 180,
+          "unitate": "ml"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "nume": "Brioșe cu afine",
+      "categorie": "Gustare_2",
+      "portie": "1 copil",
+      "ingrediente": [
+        {
+          "nume": "Ou",
+          "cantitate": 0.2,
+          "unitate": "bucată"
+        },
+        {
+          "nume": "Zahăr",
+          "cantitate": 10,
+          "unitate": "g"
+        },
+        {
+          "nume": "Lapte",
+          "cantitate": 5,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Ulei",
+          "cantitate": 10,
+          "unitate": "ml"
+        },
+        {
+          "nume": "Făină",
+          "cantitate": 20,
+          "unitate": "g"
+        },
+        {
+          "nume": "Praf de copt",
+          "cantitate": 0.1,
+          "unitate": "g"
+        },
+        {
+          "nume": "Sare",
+          "cantitate": 0.1,
+          "unitate": "g"
+        },
+        {
+          "nume": "Zahăr vanilat",
+          "cantitate": 0.1,
+          "unitate": "g"
+        },
+        {
+          "nume": "Afine",
+          "cantitate": 30,
           "unitate": "g"
         }
       ]
     }
-  ]
+  ],
+  "meniu_saptamanal": {
+    "luni": {
+      "mic_dejun": {
+        "retetaId": 1,
+        "descriere": "Tartine cu muschi file și ardei, lapte"
+      },
+      "gustare_1": {
+        "retetaId": 10,
+        "descriere": "Banana"
+      },
+      "pranz_ciorba": {
+        "retetaId": 13,
+        "descriere": "Ciorbă de legume (200g)"
+      },
+      "pranz_fel_principal": {
+        "retetaId": 18,
+        "descriere": "Ostropel cu carne de curcan (100g) + Mămăligă (50g)",
+        "retetaId2": 19
+      },
+      "gustare_2": {
+        "retetaId": 24,
+        "descriere": "Iaurt Activia cu cereale"
+      }
+    },
+    "marti": {
+      "mic_dejun": {
+        "retetaId": 2,
+        "descriere": "Tartine cu unt, cașcaval și castraveți, ceai de mentă"
+      },
+      "gustare_1": {
+        "retetaId": 11,
+        "descriere": "Caise din compot (100g)"
+      },
+      "pranz_ciorba": {
+        "retetaId": 14,
+        "descriere": "Ciorbă a la Grec cu carne de curcan (200g)"
+      },
+      "pranz_fel_principal": {
+        "retetaId": 20,
+        "descriere": "Orez sârbesc cu piept de pui la cuptor (100g) + sfeclă roșie (50g)"
+      },
+      "gustare_2": {
+        "retetaId": 28,
+        "descriere": "Brioșe cu afine"
+      }
+    },
+    "miercuri": {
+      "mic_dejun": {
+        "retetaId": 3,
+        "descriere": "Tartine cu unt, 1/2 ou fiert și roșie, ceai de lămâie"
+      },
+      "gustare_1": {
+        "retetaId": 12,
+        "descriere": "Piersică din compot (100g)"
+      },
+      "pranz_ciorba": {
+        "retetaId": 15,
+        "descriere": "Ciorbă de varză (200g)"
+      },
+      "pranz_fel_principal": {
+        "retetaId": 21,
+        "descriere": "Paste bolognese (150g)"
+      },
+      "gustare_2": {
+        "retetaId": 26,
+        "descriere": "Baton cu vanilie"
+      }
+    },
+    "joi": {
+      "mic_dejun": {
+        "retetaId": 4,
+        "descriere": "Tartine cu unt și gem de caise, lapte"
+      },
+      "gustare_1": {
+        "retetaId": 10,
+        "descriere": "Banana (100g)"
+      },
+      "pranz_ciorba": {
+        "retetaId": 16,
+        "descriere": "Supă cu paste frunzulite (200g)"
+      },
+      "pranz_fel_principal": {
+        "retetaId": 22,
+        "descriere": "Ghiveci cu legume și carne de pui (150g)"
+      },
+      "gustare_2": {
+        "retetaId": 27,
+        "descriere": "Griș cu lapte (180g)"
+      }
+    },
+    "vineri": {
+      "mic_dejun": {
+        "retetaId": 6,
+        "descriere": "Cereale cu lapte (200g)"
+      },
+      "gustare_1": {
+        "retetaId": 10,
+        "descriere": "Banana (100g)"
+      },
+      "pranz_ciorba": {
+        "retetaId": 17,
+        "descriere": "Ciorbă ardelenească cu carne de pui (200g)"
+      },
+      "pranz_fel_principal": {
+        "retetaId": 23,
+        "descriere": "Tocănită de vițel cu piure de cartofi și ardei copt (150g)"
+      },
+      "gustare_2": {
+        "retetaId": 5,
+        "descriere": "Tartine cu șuncă și ardei (50g)"
+      }
+    }
+  }
 }
